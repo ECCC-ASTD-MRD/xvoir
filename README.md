@@ -1,5 +1,8 @@
 XVoir: FSTD meta information visualisation program
 
+Xvoir shows the table of contents of the given RPN standard file
+
+
 # At CMC
 
 ## Build dependencies
@@ -40,7 +43,7 @@ if you compiled it.
 ```
 mkdir build
 cd build
-cmake .. -DCMAKE_INSTALL_PREFIX=[your install path] [-Drmn_ROOT=[path to librmn]]
+cmake .. -DCMAKE_INSTALL_PREFIX=[your install path] [-Drmn_ROOT=[librmn_install_path]]
 make -j 4
 make package
 ```
@@ -64,4 +67,11 @@ cd build
 cmake .. -DCMAKE_INSTALL_PREFIX=${your_choice} -Drmn_ROOT=${librmn_install_path}
 make -j 4
 make install
+```
+
+## Run
+
+Call it with:
+```
+xvoir [name-of-the-fst-file]
 ```
